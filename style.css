@@ -1,0 +1,501 @@
+/* GENERAL */
+body {
+  margin: 0;
+  font-family: Arial;
+  background: #fff7e6;
+}
+
+/* HEADER */
+header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  background: linear-gradient(90deg, #ffb300, #ff6f00);
+  padding: 15px;
+  color: white;
+}
+
+/* NAV */
+nav a {
+  margin: 10px;
+  color: white;
+  text-decoration: none;
+  font-weight: bold;
+}
+
+/* HERO */
+.hero {
+  text-align: center;
+  padding: 60px 20px;
+  background: url('IMG_5659.jpg') center/cover;
+  color: white;
+}
+.shop-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+  gap: 25px;
+  padding: 25px;
+}
+
+.card {
+  min-height: 350px;
+}
+
+
+/* CART PAGE */
+.cart-page {
+  background: #fff3e0;
+}
+
+/* CART SECTION */
+.cart-section {
+  max-width: 600px;
+  margin: 30px auto;
+  background: white;
+  padding: 20px;
+  border-radius: 12px;
+  box-shadow: 0 0 10px #ddd;
+}
+
+/* CART ITEM */
+.cart-item {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  background: #fff7e6;
+  padding: 10px;
+  margin: 10px 0;
+  border-radius: 8px;
+}
+
+/* REMOVE BUTTON */
+.remove-btn {
+  background: red;
+  color: white;
+  border: none;
+  padding: 5px 10px;
+  border-radius: 6px;
+  cursor: pointer;
+}
+
+/* BUTTON */
+button {
+  background: #ff9800;
+  color: white;
+  border: none;
+  padding: 8px 12px;
+  border-radius: 8px;
+  cursor: pointer;
+}
+
+/* ABOUT HERO */
+.about-hero {
+  height: 250px;
+    url("IMG_5659.jpg") center /cover;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  color: #f7ddb6;
+}
+
+/* FEEDBACK */
+.feedback-box {
+  max-width: 400px;
+  margin: 30px auto;
+  background:#f7ddb6;
+  padding: 15px;
+  border-radius: 10px;
+}
+
+.feedback-box input,
+.feedback-box textarea,
+.feedback-box select {
+  width: 95%;
+  padding: 10px;
+  margin: 10px 0;
+}
+
+/* HOME BUTTON */
+.home-btn {
+  position: absolute;
+  top: 10px;
+  right: 10px;
+}
+.about-page {
+  background: #fff7e6;
+}
+
+/* HERO */
+.about-hero {
+  height: 300px;
+  background: linear-gradient(rgba(0,0,0,0.5), rgba(0,0,0,0.5)),
+  url("IMG_5659.jpg");
+  background-size: cover;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  color: white;
+}
+
+/* CONTENT */
+.about-content {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(250px,1fr));
+  gap: 20px;
+  padding: 30px;
+}
+
+.about-box {
+  background: white;
+  padding: 20px;
+  border-radius: 12px;
+  box-shadow: 0 0 15px #ddd;
+  transition: 0.3s;
+}
+
+.about-box:hover {
+  transform: translateY(-5px);
+}
+/* SHOP PAGE FIX */
+.shop-page {
+  background: #fff7e6;
+}
+
+/* GRID */
+.shop-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+  gap: 20px;
+  padding: 20px;
+}
+
+/* CARD */
+.card {
+  background: white;
+  padding: 12px;
+  border-radius: 12px;
+  box-shadow: 0 0 10px #ddd;
+  text-align: center;
+  transition: 0.3s;
+  overflow: hidden;
+}
+
+/* IMAGE FIX */
+.card img {
+  width: 100%;
+  height: 160px;
+  object-fit: cover;
+  border-radius: 8px;
+}
+
+/* TEXT FIX */
+.card h3 {
+  font-size: 16px;
+  margin: 8px 0;
+}
+
+.card p {
+  font-size: 13px;
+}
+
+/* PRICE */
+.card b {
+  display: block;
+  margin: 8px 0;
+}
+
+/* BUTTON card */
+.card button {
+  width: auto;
+  padding: 8px 12px;
+  font-size: 13px;
+}.
+<!DOCTYPE html>
+<html>
+<head>
+<meta charset="UTF-8">
+<title>Cart</title>
+<link rel="stylesheet" href="style.css">
+</head>
+
+<body class="cart-page">
+
+<header>
+  <h2>🛒 Your Cart</h2>
+
+  <nav>
+    <a href="index.html">Home</a>
+    <a href="shop.html">Shop</a>
+  </nav>
+</header>
+
+<section class="cart-section">
+
+  <h3>Your Selected Products</h3>
+
+  <div id="cartItems"></div>
+
+  <h3>Total: <span id="total">0</span> AFN</h3>
+
+</section>
+
+<script src="app.js"></script>
+
+
+/* CART PAGE BACKGROUND */
+.cart-page {
+  background: #fff7e6;
+}
+
+/* TITLE */
+.page-title {
+  text-align: center;
+  margin-top: 20px;
+}
+
+/* GRID LIKE ABOUT */
+.cart-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+  gap: 20px;
+  padding: 20px;
+}
+
+/* CART BOX (like ABOUT boxes) */
+.cart-item {
+  background: white;
+  padding: 15px;
+  border-radius: 12px;
+  box-shadow: 0 0 12px #ddd;
+  text-align: center;
+  transition: 0.3s;
+  animation: fadeIn 0.5s ease;
+}
+
+/* hover animation */
+.cart-item:hover {
+  transform: translateY(-5px);
+}
+
+/* REMOVE BUTTON */
+.cart-item button {
+  margin-top: 10px;
+  background: red;
+  color: white;
+  border: none;
+  padding: 6px 10px;
+  border-radius: 8px;
+  cursor: pointer;
+}
+
+/* TOTAL BOX */
+.total-box {
+  text-align: center;
+  margin-top: 20px;
+}
+
+/* ANIMATION */
+@keyframes fadeIn {
+  from {
+    opacity: 0;
+    transform: scale(0.9);
+  }
+  to {
+    opacity: 1;
+    transform: scale(1);
+  }
+}
+.card {
+  background: white;
+  padding: 12px;
+  border-radius: 12px;
+  box-shadow: 0 0 10px #ddd;
+  text-align: center;
+  transition: all 0.3s ease; 
+  cursor: pointer;
+}
+
+
+.card:hover {
+  transform: translateY(-8px);
+  box-shadow: 0 12px 25px rgba(0,0,0,0.2);
+}
+
+/* LOGIN PAGE BACKGROUND */
+.login-page {
+  background: #fff7e6;
+  font-family: Arial;
+  margin: 0;
+}
+
+/* TITLE */
+.login-title {
+  text-align: center;
+  margin-top: 80px;
+  font-size: 22px;
+  color: #333;
+}
+
+/* LOGIN BOX */
+.login-box {
+  width: 90%;
+  max-width: 350px;
+  margin: 40px auto;
+  background: white;
+  padding: 25px;
+  border-radius: 12px;
+  box-shadow: 0 0 15px rgba(0,0,0,0.1);
+  text-align: center;
+  animation: fadeIn 0.5s ease;
+}
+
+/* INPUTS */
+.login-box input {
+  width: 100%;
+  padding: 12px;
+  margin: 10px 0;
+  border-radius: 8px;
+  border: 1px solid #ccc;
+  font-size: 15px;
+  outline: none;
+}
+
+/* INPUT FOCUS */
+.login-box input:focus {
+  border-color: #ff9800;
+}
+
+/* LOGIN BUTTON */
+.login-box button {
+  width: 100%;
+  padding: 12px;
+  background: #ff9800;
+  color: white;
+  border: none;
+  border-radius: 8px;
+  cursor: pointer;
+  font-size: 16px;
+  transition: 0.3s;
+}
+
+/* BUTTON HOVER */
+.login-box button:hover {
+  background: #e68900;
+  transform: translateY(-2px);
+}
+
+/* MESSAGE TEXT */
+#msg {
+  margin-top: 8px;
+  font-size: 10px;
+}
+
+/* HOME BUTTON */
+.home-btn {
+  position: absolute;
+  top: 10px;
+  right: 10px;
+  background: #ff9800;
+  color: white;
+  border: none;
+  padding: 8px 12px;
+  border-radius: 8px;
+  cursor: pointer;
+}
+
+/* ANIMATION */
+@keyframes fadeIn {
+  from {
+    opacity: 0;
+    transform: scale(0.95);
+  }
+  to {
+    opacity: 1;
+    transform: scale(1);
+  }
+}
+
+
+/* ABOUT HERO WITH IMAGE */
+.about-hero {
+  height: 300px;
+  background-image: url("IMG_5659.jpg"); /* یا لینک عکس */
+  background-size: cover;
+  background-position: center;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  color: #f7ddb6
+  text-align: center;
+  border-radius: 12px;
+  margin: 10px;
+}
+
+/* DARK OVERLAY  */
+.about-hero {
+  position: relative;
+}
+
+.about-hero::before {
+  content: "";
+  position: absolute;
+  top: 0;
+  left: 0;
+  right: 0;
+  bottom: 0;
+  background: rgba(0,0,0,0.4);
+  border-radius: 12px;
+}
+
+/* TEXT ABOVE IMAGE */
+.about-hero h1,
+.about-hero p {
+  position: relative;
+  z-index: 2;
+}
+/* HOME BUTTON */
+.home-btn {
+  position: absolute;
+  top: 10px;
+  right: 10px;
+  background: #ff9800;
+  color: white;
+  border: none;
+  padding: 10px 14px;
+  border-radius: 8px;
+  cursor: pointer;
+  font-size: 14px;
+  z-index: 1000;
+}
+
+/* hover effect */
+.home-btn:hover {
+  background: #e68900;
+  transform: translateY(-2px);
+}
+
+/* HOME BUTTON (for all pages) */
+.home-btn {
+  position: absolute;
+  top: 10px;
+  right: 10px;
+  background: #ff9800;
+  color: white;
+  border: none;
+  padding: 10px 14px;
+  border-radius: 8px;
+  cursor: pointer;
+  font-size: 14px;
+  z-index: 1000;
+}
+
+.home-btn:hover {
+  background: #e68900;
+  transform: translateY(-2px);
+}
+
+</body>
+</html>

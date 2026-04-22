@@ -1,0 +1,43 @@
+<!DOCTYPE html>
+<html>
+<head>
+<meta charset="UTF-8">
+<title>Feedback</title>
+<link rel="stylesheet" href="style.css">
+</head>
+
+<body class="feedback-page">
+  <button class="home-btn" onclick="location.href='index.html'">🏠 Home</button>
+
+<header>
+  <h2>📝 Customer Feedback</h2>
+</header>
+
+<section class="feedback-box">
+
+  <h2>Share Your Experience</h2>
+
+  <input id="name" placeholder="Your Name">
+  <textarea id="message" placeholder="Write your feedback"></textarea>
+
+  <select id="rating">
+    <option value="⭐">⭐</option>
+    <option value="⭐⭐">⭐⭐</option>
+    <option value="⭐⭐⭐">⭐⭐⭐</option>
+    <option value="⭐⭐⭐⭐">⭐⭐⭐⭐</option>
+    <option value="⭐⭐⭐⭐⭐">⭐⭐⭐⭐⭐</option>
+  </select>
+
+  <button onclick="sendFeedback()">Submit</button>
+
+</section>
+
+<section class="feedback-list">
+  <h3>Customer Reviews</h3>
+  <div id="feedbackList"></div>
+</section>
+
+<script src="app.js"></script>
+
+</body>
+</html>
